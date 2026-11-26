@@ -11,7 +11,7 @@ app.use(express.json());
 app.use(cors());
 
 // Database Connection With MongoDB
-mongoose.connect("mongodb+srv://kartiksingh:kartik123@cluster0.bs48hcx.mongodb.net/e-commerce");
+mongoose.connect("add the mongodb atlas key");
 
 // paste your mongoDB Connection string above with password
 // password should not contain '@' special character
